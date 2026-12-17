@@ -1,0 +1,18 @@
+[package]
+name = "ara1011"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1011 Ocean Guide — practical go / caution / no-go decisions for fishing, diving, conservation and coastal navigation, local and crate-free"
+license = "MIT"
+
+[lib]
+name = "ara1011"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1011"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
