@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ARA 1011">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#e7c873"/>
+  </linearGradient></defs>
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#0b0f14"/>
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="none" stroke="url(#g)" stroke-width="3"/>
+  <circle cx="60" cy="52" r="30" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <path d="M60 30 L68 52 L60 74 L52 52 Z" fill="#2dd4bf"/>
+  <circle cx="60" cy="52" r="5" fill="#e7c873"/>
+  <path d="M28 90 Q44 80 60 90 T92 90" stroke="#e7c873" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="60" y="106" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#2dd4bf">1011</text>
+</svg>
