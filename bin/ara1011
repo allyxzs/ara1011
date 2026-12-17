@@ -1,0 +1,11 @@
+#!/bin/sh
+# ARA 1011 Ocean Guide launcher — uses the release binary if present,
+# otherwise builds with cargo. No external crates are downloaded.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/target/release/ara1011"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$ROOT"
+exec cargo run --release --quiet -- "$@"
